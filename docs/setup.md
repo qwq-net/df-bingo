@@ -1,19 +1,22 @@
 # セットアップガイド
 
-## 前提条件
+開発には Node.js と npm が必要です。Node.js は最新の LTS を推奨します。
 
-- Node.js (最新のLTS推奨)
-- npm
+## コマンド
 
-## プロジェクト構成
+| コマンド | 内容 |
+|---|---|
+| `npm install` | 依存関係のインストール |
+| `npm run dev` | 開発サーバーの起動 |
+| `npm run build` | 型チェックと本番用のビルド |
+| `npm run preview` | ビルド結果をローカルで確認 |
+| `npm run lint` | Lint の実行 |
 
-- `src/`: ソースコード (React + TypeScript)
-- `public/`: 静的資産
-- `docs/`: プロジェクトドキュメント
+## 構成
 
-## スクリプト
-
-- `npm run dev`: 開発サーバーを起動します。
-- `npm run build`: プロダクション用にビルドします。
-- `npm run preview`: ビルドした内容をローカルで確認します。
-- `npm run lint`: Lintチェックを実行します。
+| 場所 | 内容 |
+|---|---|
+| `src/` | 画面とゲームの処理。React と TypeScript で実装 |
+| `public/` | アイコンなどの静的ファイル |
+| `worker/` | ビルド結果を配信する Cloudflare Workers の処理 |
+| `docs/` | ドキュメント |
